@@ -21,6 +21,6 @@ block(5.5,2.95,7.5,3.1,0);block(5.5,-3.1,7.5,-2.95,1);
 for(let i=0;i<16;i++)box(1.9,.2,.375,6.5,(i+1)*H/16-.1,-3+(i+.5)*.375,M.wood,true);
 door(0,-6.1,0,true,'pintu utama');
 wall(-2.1,-6,-2,-1,1,M.glass);wall(-2.1,.6,-2,6,1,M.glass);door(-2.05,-.2,1,false,'pintu Owner');
-desk(-3,-3.5,0);desk(-5,.5,0);desk(-2,.5,0);desk(3,.5,0);desk(-5,1,1);
+desk(-3,-3.5,0);desk(-5,.5,0);desk(-2,.5,0);desk(3,.5,0);desk(-5,1,1);for(const x of[-5,-2,3])desk(x,3.5,0);
 const doc=box(.3,.03,.4,-4.4,H+.85,1.1,M.paper);
 things.push({type:'doc',x:-4.4,z:1.1,f:1},{type:'pc',x:-5,z:1.4,f:1});
